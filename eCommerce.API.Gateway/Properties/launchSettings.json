@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "USERS_MICROSERVICE_NAME": "localhost",
+        "USERS_MICROSERVICE_PORT": "8000",
+        "PRODUCTS_MICROSERVICE_NAME": "localhost",
+        "PRODUCTS_MICROSERVICE_PORT": "9000",
+        "ORDERS_MICROSERVICE_NAME": "localhost",
+        "ORDERS_MICROSERVICE_PORT": "7000"
+      },
+      "dotnetRunMessages": true
+    },
+    "https": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "https://localhost:5001;http://localhost:5000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "USERS_MICROSERVICE_NAME": "localhost",
+        "USERS_MICROSERVICE_PORT": "8000",
+        "PRODUCTS_MICROSERVICE_NAME": "localhost",
+        "PRODUCTS_MICROSERVICE_PORT": "9000",
+        "ORDERS_MICROSERVICE_NAME": "localhost",
+        "ORDERS_MICROSERVICE_PORT": "7000"
+      },
+      "dotnetRunMessages": true
+    }
+  }
+}
